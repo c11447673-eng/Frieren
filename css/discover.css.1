@@ -1,0 +1,749 @@
+/* Discover Page - Estilo Tinder */
+
+/* Body fijo sin scroll */
+.discover-page {
+  overflow: hidden !important;
+  height: 100vh !important;
+  width: 100vw !important;
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 50%, #f48fb1 100%);
+}
+
+.discover-page * {
+  box-sizing: border-box;
+}
+
+/* Layout principal - estilo Tinder */
+.discover-main {
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: calc(100vh - 100px);
+  padding: 20px;
+  overflow: hidden;
+}
+
+.discover-container {
+  width: 100%;
+  max-width: 500px;
+  height: 100%;
+  max-height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Header compacto */
+.discover-page .header {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.discover-page .header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.discover-page .logo-section {
+  flex-shrink: 0;
+}
+
+.discover-page .header-nav {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.discover-page .country-selector {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.discover-page .header-legal {
+  flex-shrink: 0;
+}
+
+.btn-legal {
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-legal:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: var(--primary-pink);
+  transform: translateY(-2px);
+}
+
+.header-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-nav {
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid var(--primary-pink);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-nav:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-nav.active {
+  background: var(--primary-pink);
+  box-shadow: 0 4px 15px rgba(248, 180, 217, 0.4);
+}
+
+/* Card wrapper */
+.discover-card-wrapper {
+  min-height: 500px; /* Prevenir CLS */
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Card principal - estilo Tinder */
+.discover-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  width: 100%;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  animation: slideIn 0.3s ease;
+  position: relative;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Foto - estilo Tinder */
+.card-photo {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.card-photo:hover {
+  transform: scale(1.02);
+}
+
+.card-photo-placeholder {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, var(--soft-pink), var(--primary-pink));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+/* Contenido compacto */
+.card-content {
+  padding: 20px;
+  background: white;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.discover-card-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+.card-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--elegant-black);
+  margin-bottom: 3px;
+}
+
+.card-age {
+  font-size: 1.1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.card-location {
+  color: #999;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Info grid compacto */
+.card-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.card-info-item {
+  background: var(--light-gray);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.card-info-label {
+  font-size: 0.7rem;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.card-info-value {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--elegant-black);
+}
+
+/* Descripción compacta */
+.card-description {
+  background: rgba(248, 180, 217, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid var(--primary-pink);
+  margin-bottom: 10px;
+  max-height: 80px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.card-description-text {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--elegant-black);
+  word-wrap: break-word;
+}
+
+/* Pruebas pequeñas */
+.card-proofs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 0;
+  margin-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-pink) var(--light-gray);
+}
+
+.card-proofs::-webkit-scrollbar {
+  height: 4px;
+}
+
+.card-proofs::-webkit-scrollbar-track {
+  background: var(--light-gray);
+  border-radius: 10px;
+}
+
+.card-proofs::-webkit-scrollbar-thumb {
+  background: var(--primary-pink);
+  border-radius: 10px;
+}
+
+.card-proof-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  border: 2px solid transparent;
+}
+
+.card-proof-img:hover {
+  transform: scale(1.05);
+  border-color: var(--primary-pink);
+}
+
+/* Botones de votación */
+.card-vote-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 10px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-vote-btn {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-vote-approve {
+  background: linear-gradient(135deg, #51cf66, #37b24d);
+  color: white;
+}
+
+.card-vote-approve:hover {
+  background: linear-gradient(135deg, #37b24d, #2b8e3d);
+  transform: translateY(-2px);
+}
+
+.card-vote-reject {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+  color: white;
+}
+
+.card-vote-reject:hover {
+  background: linear-gradient(135deg, #ee5a6f, #d63031);
+  transform: translateY(-2px);
+}
+
+.card-vote-btn:active {
+  transform: scale(0.95);
+}
+
+.vote-icon {
+  font-size: 1rem;
+}
+
+.vote-text {
+  font-size: 0.8rem;
+}
+
+/* Botón ver completo */
+.card-view-full {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.btn-view-full {
+  display: inline-block;
+  padding: 8px 18px;
+  background: var(--primary-pink);
+  color: white;
+  text-decoration: none;
+  border-radius: 18px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(248, 180, 217, 0.3);
+}
+
+.btn-view-full:hover {
+  background: var(--dark-pink);
+  transform: translateY(-2px);
+}
+
+/* Acciones externas (botones grandes estilo Tinder) */
+.discover-actions {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.action-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.action-icon {
+  font-size: 2rem;
+}
+
+.dislike-btn {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+}
+
+.dislike-btn:hover {
+  transform: scale(1.15) rotate(-10deg);
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.5);
+}
+
+.like-btn {
+  background: linear-gradient(135deg, #51cf66, #37b24d);
+}
+
+.like-btn:hover {
+  transform: scale(1.15) rotate(10deg);
+  box-shadow: 0 8px 25px rgba(81, 207, 102, 0.5);
+}
+
+.action-btn:active {
+  transform: scale(0.95);
+}
+
+.discover-hint {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Card vacía */
+.card-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 40px;
+  background: white;
+}
+
+.card-empty-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  opacity: 0.6;
+}
+
+.card-empty-text {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.card-empty-hint {
+  font-size: 0.9rem;
+  color: #999;
+  line-height: 1.6;
+}
+
+/* Modal de imágenes */
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  cursor: pointer;
+}
+
+.image-modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 90%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: zoom 0.3s;
+}
+
+@keyframes zoom {
+  from {
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+
+  to {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.image-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+.image-modal-close:hover {
+  color: var(--primary-pink);
+}
+
+/* RESPONSIVE */
+
+/* Tablets */
+@media (max-width: 1200px) {
+  .discover-main {
+    padding: 15px;
+  }
+
+  .discover-container {
+    max-width: 500px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+  .discover-page .header {
+    padding: 12px 0;
+  }
+
+  .discover-page .header-content {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .discover-page .logo-section {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .discover-page .header-nav {
+    order: 2;
+    width: 100%;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .discover-page .btn-nav {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+
+  .discover-page .country-selector {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .discover-page .header-legal {
+    order: 4;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-legal {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+
+  .discover-main {
+    height: calc(100vh - 90px);
+    padding: 10px;
+  }
+
+  .discover-container {
+    max-height: 100%;
+    gap: 15px;
+  }
+
+  .discover-card {
+    height: auto;
+    max-height: 85vh;
+  }
+
+  .card-photo {
+    height: 350px;
+  }
+
+  .card-photo-placeholder {
+    height: 150px;
+  }
+
+  .card-content {
+    padding: 15px;
+  }
+
+  .card-name {
+    font-size: 1.3rem;
+  }
+
+  .card-age {
+    font-size: 1rem;
+  }
+
+  .card-info-grid {
+    gap: 6px;
+  }
+
+  .card-info-item {
+    padding: 6px;
+  }
+
+  .card-description {
+    padding: 8px;
+    max-height: 60px;
+  }
+
+  .card-description-text {
+    font-size: 0.75rem;
+  }
+
+  .discover-actions {
+    gap: 30px;
+  }
+
+  .action-btn {
+    width: 60px;
+    height: 60px;
+  }
+
+  .action-icon {
+    font-size: 1.8rem;
+  }
+
+  .card-proof-img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+  .discover-main {
+    padding: 5px;
+  }
+
+  .discover-container {
+    gap: 12px;
+  }
+
+  .discover-card {
+    max-height: 80vh;
+  }
+
+  .card-photo {
+    height: 300px;
+  }
+
+  .card-photo-placeholder {
+    height: 120px;
+  }
+
+  .card-content {
+    padding: 12px;
+  }
+
+  .card-name {
+    font-size: 1.2rem;
+  }
+
+  .card-age {
+    font-size: 0.9rem;
+  }
+
+  .card-info-grid {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .card-info-label {
+    font-size: 0.65rem;
+  }
+
+  .card-info-value {
+    font-size: 0.8rem;
+  }
+
+  .card-description {
+    padding: 6px;
+    max-height: 50px;
+  }
+
+  .card-description-text {
+    font-size: 0.7rem;
+  }
+
+  .discover-actions {
+    gap: 25px;
+  }
+
+  .action-btn {
+    width: 55px;
+    height: 55px;
+  }
+
+  .action-icon {
+    font-size: 1.6rem;
+  }
+
+  .card-proof-img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .card-vote-btn {
+    padding: 6px 10px;
+    font-size: 0.7rem;
+  }
+}

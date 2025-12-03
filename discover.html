@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Descubrir Casos - RNI | Contenido Ficticio | Solo 18+</title>
+  <meta name="description"
+    content="⚠️ CONTENIDO FICTICIO - Descubre y explora anécdotas anónimas inventadas. Todos los casos son ficticios e inventados. Solo mayores de 18 años. Busca por país, departamento, distrito y más. Plataforma comunitaria totalmente anónima.">
+  <meta name="keywords"
+    content="anécdotas ficticias, contenido inventado, historias inventadas, plataforma anónima, comunidad, búsqueda, filtros, verificación comunitaria, mayores 18 años">
+  <meta name="author" content="RNI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://infielesnacionalregistro.xyz/discover.html">
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infielesnacionalregistro.xyz/discover.html">
+  <meta property="og:title" content="Descubrir Casos - RNI | Contenido Ficticio">
+  <meta property="og:description"
+    content="⚠️ CONTENIDO FICTICIO - Descubre y explora anécdotas anónimas inventadas. Todos los casos son ficticios e inventados. Solo mayores de 18 años. Busca por país, departamento, distrito y más.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="RNI">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://infielesnacionalregistro.xyz/discover.html">
+  <meta name="twitter:title" content="Descubrir Casos - RNI">
+  <meta name="twitter:description" content="Descubre y explora anécdotas anónimas. Los casos son ficticios e inventados. Busca por país, departamento, distrito y más.">
+
+  <!-- Preload crítico: Logo SVG para mejorar LCP -->
+  <link rel="preload" href="/assets/logo.svg" as="image" type="image/svg+xml" fetchpriority="high">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#f8b4d9">
+  <meta name="msapplication-TileColor" content="#f8b4d9">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/discover.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Descubrir Casos - RNI",
+    "description": "Descubre y explora anécdotas anónimas en el Registro Nacional de Infieles. Los casos son ficticios e inventados. Busca por país, departamento, distrito y más.",
+    "url": "https://infielesnacionalregistro.xyz/discover.html",
+    "inLanguage": "es",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "RNI - Registro Nacional de Infieles",
+      "url": "https://infielesnacionalregistro.xyz"
+    }
+  }
+  </script>
+</head>
+<body class="discover-page">
+  <div id="toast-container"></div>
+
+  <!-- Popup de Divulgación -->
+  <div id="divulga-popup" class="divulga-popup-overlay" style="display: none;">
+    <div class="divulga-popup">
+      <button class="divulga-popup-close" id="divulga-popup-close">&times;</button>
+      <div class="divulga-popup-content">
+        <div class="divulga-popup-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h2 class="divulga-popup-title">DIVULGA AMIGA</h2>
+        <div class="divulga-popup-message">
+          <p style="margin-bottom: 15px; line-height: 1.6;">
+            Nuestra página anterior <strong>(<a href="https://registronacionaldeinfieles.netlify.app/" target="_blank" rel="noopener" style="color: var(--primary-pink); text-decoration: underline;">registronacionaldeinfieles.netlify.app</a>)</strong> fue víctima de su propio éxito.
+          </p>
+          <p style="margin-bottom: 15px; line-height: 1.6;">
+            Como hay mucha gente entrando, se cerró automáticamente y no hay financiación. Por eso usamos este <strong>backup</strong>.
+          </p>
+          <p style="margin-bottom: 20px; line-height: 1.6; font-weight: 600; color: var(--primary-pink);">
+            <strong style="display: flex; align-items: center; gap: 6px; margin-bottom: 8px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z" fill="currentColor"/>
+              </svg>
+              Este es el link estable:
+            </strong>
+            <a href="https://infielesnacionalregistro.xyz/" style="color: var(--primary-pink); text-decoration: underline; word-break: break-all;">https://infielesnacionalregistro.xyz/</a>
+          </p>
+          
+          <div style="margin-bottom: 20px; padding: 16px 18px; background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(76, 175, 80, 0.05)); border-radius: 12px; border-left: 3px solid #4caf50;">
+            <strong style="color: #2e7d32; display: block; margin-bottom: 10px; font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" fill="currentColor"/>
+              </svg>
+              NOSOTROS NO COBRAMOS POR ELIMINAR MENSAJES
+            </strong>
+            <p style="margin: 0; line-height: 1.6; color: #2e7d32;">
+              A diferencia de otras páginas que <strong>cobran por eliminar contenido</strong>, aquí puedes <strong>denunciar y eliminar legalmente</strong> de forma gratuita usando el botón "Denunciar". Si una publicación recibe suficientes denuncias, será ocultada automáticamente sin costo alguno.
+            </p>
+          </div>
+          
+          <div style="margin-bottom: 20px; padding: 16px 18px; background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(33, 150, 243, 0.05)); border-radius: 12px; border-left: 3px solid #2196f3;">
+            <strong style="color: #1565c0; display: block; margin-bottom: 10px; font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
+              </svg>
+              CONTENIDO ORIGINAL Y RESPETO LEGAL
+            </strong>
+            <p style="margin: 0; line-height: 1.6; color: #1565c0;">
+              Los datos de esta página <strong>nacen aquí</strong>, no los robamos de otras páginas. Todo el contenido es generado por usuarios anónimos de nuestra plataforma. <strong>Respetamos la identidad de todos por legalidad</strong> y cumplimos con todas las normativas de protección de datos y privacidad.
+            </p>
+          </div>
+          
+          <p style="margin-bottom: 0; line-height: 1.6; font-size: 0.95rem; color: #666;">
+            <strong style="display: flex; align-items: center; gap: 6px;">¡Por favor, comparte este link con tus amigas!
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink: 0;">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#f8b4d9"/>
+              </svg>
+            </strong>
+          </p>
+        </div>
+        <div class="divulga-popup-actions">
+          <button id="divulga-popup-understood" class="btn-primary">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo-section">
+          <img src="/assets/logo.svg" alt="RNI Logo" class="logo-icon" width="50" height="50" fetchpriority="high" loading="eager">
+          <div>
+            <h1 class="logo">RNI</h1>
+            <p class="tagline">Registro Nacional de Infieles</p>
+          </div>
+        </div>
+        
+        <div class="header-nav">
+          <button onclick="window.location.href='/'" class="btn-nav">
+            📋 Lista Negra
+          </button>
+          <button class="btn-nav active">
+            🔥 Descubrir
+          </button>
+          <button onclick="window.location.href='/stats.html'" class="btn-nav">
+            📊 Estadísticas
+          </button>
+        </div>
+
+        <div class="header-legal">
+          <button id="btn-legal-defense" class="btn-legal" title="Marco Legal, Política de Privacidad y Derecho al Olvido">
+            ⚖️ Legal y Privacidad
+          </button>
+        </div>
+        
+        <div class="country-selector">
+          <label class="country-label">País:</label>
+          <select id="country-select" class="elegant-select">
+            <option value="PE">🇵🇪 Perú</option>
+            <option value="MX">🇲🇽 México</option>
+            <option value="CO">🇨🇴 Colombia</option>
+            <option value="AR">🇦🇷 Argentina</option>
+            <option value="CL">🇨🇱 Chile</option>
+            <option value="ES">🇪🇸 España</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="discover-main">
+    <!-- Disclaimer Legal Grande y Visible -->
+
+
+    <div class="discover-container">
+      <div class="discover-card-wrapper">
+        <div id="discover-card" class="discover-card">
+          <!-- Card se renderiza aquí -->
+        </div>
+        
+        <div class="discover-actions">
+          <button id="btn-dislike" class="action-btn dislike-btn" title="No me interesa">
+            <span class="action-icon">👎</span>
+          </button>
+          
+          <button id="btn-like" class="action-btn like-btn" title="Me interesa">
+            <span class="action-icon">👍</span>
+          </button>
+        </div>
+        
+        <div class="discover-hint">
+          <p>👆 Desliza o usa los botones para continuar</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal para ver imágenes en grande -->
+  <div id="image-modal" class="image-modal" onclick="closeImageModal()">
+    <span class="image-modal-close">&times;</span>
+    <img id="modal-image" class="image-modal-content" alt="Imagen ampliada">
+  </div>
+
+  <!-- Scripts necesarios -->
+  <script src="/js/config.js"></script>
+  <script src="/js/storage.js"></script>
+  <script src="/js/sync.js"></script>
+  <script src="/js/geolocation.js"></script>
+  <script src="/js/discover.js"></script>
+  <script src="/js/discover-app.js"></script>
+  
+  <script>
+    function closeImageModal() {
+      const modal = document.getElementById('image-modal');
+      if (modal) {
+        modal.style.display = 'none';
+      }
+    }
+    
+    // Cerrar modal al hacer click fuera
+    document.addEventListener('click', (e) => {
+      const modal = document.getElementById('image-modal');
+      if (e.target === modal) {
+        closeImageModal();
+      }
+    });
+  </script>
+
+  <!-- Modal de Defensa Legal, Política de Privacidad y Derecho al Olvido -->
+  <div id="legal-defense-modal" class="modal-overlay" style="display: none;">
+    <div class="modal legal-modal" style="max-width: 900px; max-height: 90vh; overflow-y: auto;">
+      <div class="modal-header">
+        <h2>⚖️ Marco Legal • 🔒 Política de Privacidad • 🗑️ Derecho al Olvido</h2>
+        <button class="modal-close" id="legal-defense-close">&times;</button>
+      </div>
+      <div class="modal-body" style="padding: 30px;">
+        <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 25px; border-left: 4px solid var(--primary-pink);">
+          <h3 style="color: var(--primary-pink); margin-bottom: 15px; font-size: 1.2rem;">Respuesta Legal Estándar</h3>
+          <p style="line-height: 1.8; color: #333; margin-bottom: 15px;">
+            Hola, gracias por comunicarte. Queremos aclarar de forma transparente y con base en el marco legal cómo funciona la plataforma y cuál es nuestra responsabilidad real.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">1. Naturaleza de la Plataforma</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            Esta es una plataforma de <strong>anécdotas anónimas</strong>. Tal como se indica claramente en la sección de Privacidad y Legalidad del propio sitio: <strong>no verificamos identidades, no solicitamos documentos, no recopilamos datos personales identificables</strong> y no realizamos ningún tipo de tratamiento de información privada. El contenido es generado únicamente por usuarios anónimos, de manera similar a foros como 4chan u otras plataformas donde cualquier persona puede publicar historias o percepciones.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">2. Responsabilidad del Contenido</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            Respecto a los nombres que puedan aparecer en alguna anécdota, es importante señalar que <strong>la responsabilidad recae exclusivamente en el usuario que decidió escribir y publicar dicho contenido</strong>. Esto no constituye tratamiento de datos por parte de la plataforma y, por lo tanto, no genera responsabilidad conforme a las leyes de Protección de Datos Personales, que aplican únicamente cuando una entidad recopila, administra o procesa activamente información personal, lo cual no ocurre aquí.
+          </p>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            La situación es equivalente a lo que ocurre en redes sociales como Facebook, X o Reddit: cuando alguien "expone" o menciona a otra persona, la responsabilidad del contenido es del autor de la publicación, no del sitio que solo aloja mensajes generados por terceros. En ninguna de estas plataformas, incluyendo la nuestra, existe verificación de identidad ni vinculación con perfiles reales.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">3. Perfiles Públicos en Redes Sociales</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            Cuando un perfil es público, cualquier persona puede ver, compartir o enlazar su contenido. Esto no puede ser controlado ni restringido por esta plataforma, ya que no realizamos ningún acceso ni extracción de información. Los usuarios simplemente comparten enlaces que ya son de acceso público.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">4. Sobre la Difamación</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            Con relación a las leyes sobre difamación, estas se aplican entre particulares: <strong>la acción legal corresponde dirigirse contra el usuario que publicó el contenido, no contra la plataforma</strong>, porque la plataforma no participa en la creación del mensaje ni lo respalda. El rol del sitio es únicamente brindar un espacio de publicación anónima, similar a un tablón de anuncios digital.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">5. Revisión de Contenido</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            Sin embargo, para contribuir de buena fe, si nos proporcionas el enlace exacto del contenido que consideras perjudicial, podemos revisarlo bajo nuestras normas internas para verificar si incluye datos sensibles explícitos (como dirección, teléfono, documentos o información privada no pública). En caso de infringirse esas normas, el contenido será retirado. Si no infringe las reglas del sitio, te explicaremos las razones.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">6. Política de Privacidad</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            <strong>No recopilamos información personal identificable:</strong> Esta plataforma no solicita nombres reales, documentos de identidad, direcciones, números de teléfono ni ningún otro dato personal identificable. Todo el contenido es generado por usuarios anónimos.
+          </p>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            <strong>Anonimato total:</strong> No almacenamos información que pueda identificar a los usuarios que publican contenido. Las publicaciones son completamente anónimas.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+          <h4 style="color: var(--elegant-black); margin-bottom: 12px; font-size: 1.1rem; font-weight: 600;">7. Derecho al Olvido - Proceso de Eliminación de Datos</h4>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            <strong>¿Cómo solicitar la eliminación de contenido?</strong>
+          </p>
+          <ol style="line-height: 1.8; color: #555; margin-bottom: 15px; padding-left: 20px;">
+            <li>Usa el botón <strong>"Denunciar"</strong> en cualquier publicación que consideres inapropiada o que contenga información sobre ti.</li>
+            <li>Si una publicación recibe suficientes denuncias (5% de usuarios activos o mínimo 10 denuncias), será <strong>ocultada automáticamente</strong>.</li>
+            <li>Las imágenes y contenido sensible se ocultan cuando se alcanza el umbral de denuncias.</li>
+            <li>El proceso es automático y basado en la comunidad, no requiere intervención manual.</li>
+          </ol>
+          <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+            <strong>Nota:</strong> Como esta es una plataforma de contenido anónimo y ficticio, no almacenamos datos personales identificables. Si apareces en alguna publicación, es porque un usuario anónimo la creó. El sistema de denuncias permite que la comunidad oculte contenido inapropiado de forma automática.
+          </p>
+        </div>
+
+        <div style="background: #fff3cd; padding: 20px; border-radius: 10px; border-left: 4px solid #ff9800; margin-top: 25px;">
+          <p style="line-height: 1.8; color: #555; margin: 0;">
+            <strong>Conclusión:</strong> Comprendemos tu preocupación, pero desde la perspectiva técnica y legal, <strong>no existe ni tratamiento de datos personales ni responsabilidad penal atribuible a la plataforma</strong>. Aun así, estamos dispuestos a revisar el caso específico si envías el enlace correspondiente.
+          </p>
+        </div>
+
+        <div style="margin-top: 25px; padding-top: 20px; border-top: 2px solid #eee;">
+          <p style="font-size: 0.85rem; color: #999; line-height: 1.6; text-align: center;">
+            <strong>Nota:</strong> Este documento es una guía de respuesta legal estándar. Cada caso debe ser evaluado individualmente. Si recibes una comunicación legal formal, se recomienda consultar con un abogado especializado en derecho digital y protección de datos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Manejar modal de defensa legal
+    const btnLegalDefense = document.getElementById('btn-legal-defense');
+    const legalModal = document.getElementById('legal-defense-modal');
+    const legalClose = document.getElementById('legal-defense-close');
+    const linkPrivacyPolicy = document.getElementById('link-privacy-policy-discover');
+
+    const openLegalModal = () => {
+      if (legalModal) {
+        legalModal.style.display = 'flex';
+      }
+    };
+
+    if (btnLegalDefense && legalModal) {
+      btnLegalDefense.addEventListener('click', openLegalModal);
+    }
+
+    if (linkPrivacyPolicy) {
+      linkPrivacyPolicy.addEventListener('click', (e) => {
+        e.preventDefault();
+        openLegalModal();
+        setTimeout(() => {
+          const modalBody = legalModal.querySelector('.modal-body');
+          const privacySection = Array.from(modalBody.querySelectorAll('h4')).find(h => h.textContent.includes('Política de Privacidad'));
+          if (privacySection) {
+            privacySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }, 100);
+      });
+    }
+
+    if (legalClose && legalModal) {
+      legalClose.addEventListener('click', () => {
+        legalModal.style.display = 'none';
+      });
+    }
+
+    if (legalModal) {
+      legalModal.addEventListener('click', (e) => {
+        if (e.target === legalModal) {
+          legalModal.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+  <script>
+    // Mostrar popup de divulgación al cargar la página
+    document.addEventListener('DOMContentLoaded', () => {
+      // Verificar si el usuario ya cerró el popup (localStorage)
+      const popupClosed = localStorage.getItem('divulga-popup-closed');
+      
+      // Si no se ha cerrado antes, mostrar después de 1 segundo
+      if (!popupClosed) {
+        setTimeout(() => {
+          const popup = document.getElementById('divulga-popup');
+          if (popup) {
+            popup.style.display = 'flex';
+          }
+        }, 1000);
+      }
+
+      // Cerrar popup
+      const closeBtn = document.getElementById('divulga-popup-close');
+      const understoodBtn = document.getElementById('divulga-popup-understood');
+      const popup = document.getElementById('divulga-popup');
+
+      const closePopup = () => {
+        if (popup) {
+          popup.style.display = 'none';
+          // Guardar que el usuario cerró el popup (válido por 24 horas)
+          localStorage.setItem('divulga-popup-closed', Date.now().toString());
+        }
+      };
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', closePopup);
+      }
+
+      if (understoodBtn) {
+        understoodBtn.addEventListener('click', closePopup);
+      }
+
+      // Cerrar al hacer click fuera del popup
+      if (popup) {
+        popup.addEventListener('click', (e) => {
+          if (e.target === popup) {
+            closePopup();
+          }
+        });
+      }
+    });
+  </script>
+</html>

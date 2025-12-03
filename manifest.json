@@ -1,0 +1,19 @@
+{
+  "name": "RNI - Registro Nacional de Infieles",
+  "short_name": "RNI",
+  "description": "Plataforma comunitaria para documentar y verificar casos de infidelidad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f8b4d9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

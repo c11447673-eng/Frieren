@@ -1,0 +1,304 @@
+/* Sistema de contenido destacado */
+.featured-content-box {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  overflow: visible;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.featured-content-box:hover {
+  transform: translateY(-2px);
+}
+
+/* Contenedor de la imagen (caja blanca con borde rosa) */
+.featured-image-container {
+  background: white;
+  border: 2px solid var(--primary-pink);
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 0;
+  position: relative;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.featured-content-box:hover .featured-image-container {
+  box-shadow: 0 4px 12px rgba(232, 139, 183, 0.15);
+}
+
+/* Asegurar que las imágenes se ajusten correctamente */
+.featured-image-container img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.featured-image-link {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.featured-content-box:hover .featured-image {
+  transform: scale(1.02);
+}
+
+/* Botón negro de contacto (tooltip) - solo visible en hover */
+.featured-contact-button {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+  position: relative;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  max-height: 0;
+  overflow: hidden;
+}
+
+/* Mostrar botón en hover */
+.featured-content-box:hover .featured-contact-button {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  max-height: 100px;
+  margin-top: 8px;
+}
+
+/* Triángulo que conecta el botón con la caja */
+.featured-contact-button::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #1a1a1a;
+}
+
+.featured-contact-button:hover {
+  background: #2d2d2d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Widget más grande para ad3.jpg - más ancho y alto */
+.featured-content-large {
+  min-height: 500px;
+  width: 120%;
+  max-width: 320px;
+  margin-bottom: 25px;
+  margin-left: -10%; /* Se expande hacia la izquierda para ser más visible */
+  z-index: 10;
+  position: relative;
+}
+
+.featured-content-large .featured-image-link {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+}
+
+.featured-content-large .featured-image {
+  width: 100%;
+  min-height: 500px;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.featured-content-large:hover .featured-image {
+  transform: scale(1.01);
+}
+
+.featured-info {
+  padding: 12px;
+  background: white;
+}
+
+.featured-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--elegant-black);
+  margin-bottom: 4px;
+}
+
+.featured-desc {
+  font-size: 0.75rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Placeholder box (caja blanca con texto) - idéntico a featured-image-container */
+.content-placeholder-box {
+  background: white;
+  border: 2px solid var(--primary-pink);
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  position: relative;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.placeholder-text {
+  font-size: 1rem;
+  color: var(--primary-pink);
+  font-weight: 500;
+  line-height: 1.4;
+  word-break: break-word;
+  text-align: center;
+  width: 100%;
+}
+
+/* Asegurar consistencia en todas las widgets */
+.featured-image-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-overlay .modal {
+  background: white;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.modal-overlay .modal-header {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-overlay .modal-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.modal-overlay .modal-body {
+  padding: 20px;
+}
+
+.modal-overlay .modal-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay .modal-close:hover {
+  color: #000;
+}
+
+@media (max-width: 1200px) {
+  .featured-content-box {
+    margin-bottom: 15px;
+  }
+  
+  .featured-image {
+    max-height: 200px;
+    object-fit: contain;
+  }
+  
+  /* Widget grande también se ajusta en pantallas pequeñas */
+  .featured-content-large {
+    min-height: 350px;
+    width: 110%;
+    max-width: 280px;
+    margin-left: -5%;
+  }
+  
+  .featured-content-large .featured-image-link {
+    min-height: 350px;
+  }
+  
+  .featured-content-large .featured-image {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-content-large {
+    min-height: 300px;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+  
+  .featured-content-large .featured-image-link {
+    min-height: 300px;
+  }
+  
+  .featured-content-large .featured-image {
+    min-height: 300px;
+  }
+}
